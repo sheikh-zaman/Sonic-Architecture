@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Architecture - Buildings Designed from the Sound Up</title>
+    <meta name="description" content="Acoustic-optimized architecture designing physical spaces based on sound wave patterns for perfect acoustics.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p class="mb-0">Buildings designed from the sound up.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <svg class="logo" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Sound waves -->
+                        <path d="M10 30 Q30 10, 50 30 T90 30" stroke="#FFB300" stroke-width="2" fill="none" class="wave-path"/>
+                        <path d="M10 30 Q30 50, 50 30 T90 30" stroke="#FFB300" stroke-width="2" fill="none" class="wave-path"/>
+                        <!-- Building blueprint lines -->
+                        <rect x="100" y="15" width="40" height="30" stroke="#0097A7" stroke-width="2" fill="none"/>
+                        <line x1="120" y1="15" x2="120" y2="45" stroke="#0097A7" stroke-width="1"/>
+                        <line x1="100" y1="30" x2="140" y2="30" stroke="#0097A7" stroke-width="1"/>
+                        <!-- Text -->
+                        <text x="150" y="35" fill="#FAFAFA" font-family="Arial, sans-serif" font-size="18" font-weight="bold">SONIC ARCHITECTURE</text>
+                    </svg>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#demo">Demo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="demo">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Architecture That Sounds as Good as It Looks</h1>
+                    <p class="hero-subtitle">We design physical spaces using advanced sound wave pattern analysis to achieve perfect acoustics. Every building is a symphony of form and function.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg me-3">Start Your Project</button>
+                        <button class="btn btn-outline-light btn-lg">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="acoustic-demo">
+                        <canvas id="acousticCanvas"></canvas>
+                        <div class="demo-controls">
+                            <button class="btn btn-sm btn-accent" id="playDemo">Play Simulation</button>
+                            <button class="btn btn-sm btn-accent" id="resetDemo">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wave-background"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container py-5">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">Advanced Acoustic Engineering</h2>
+                    <p class="section-subtitle">Our technology transforms how buildings sound</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" stroke="#FFB300" stroke-width="3" fill="none" class="pulse-circle"/>
+                                <path d="M30 50 Q50 30, 70 50 Q50 70, 30 50" stroke="#0097A7" stroke-width="2" fill="none"/>
+                                <circle cx="50" cy="50" r="5" fill="#66BB6A"/>
+                            </svg>
+                        </div>
+                        <h3>Predictive Acoustic Modeling</h3>
+                        <p>Advanced algorithms predict sound behavior before construction begins. Our 3D modeling tools visualize sound wave propagation through your space in real-time.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="30" width="60" height="40" stroke="#0097A7" stroke-width="2" fill="none"/>
+                                <path d="M25 50 L35 40 L45 50 L55 40 L65 50 L75 40" stroke="#FFB300" stroke-width="2" fill="none"/>
+                                <circle cx="50" cy="50" r="3" fill="#66BB6A"/>
+                            </svg>
+                        </div>
+                        <h3>Material Resonance Analysis</h3>
+                        <p>Every material has a unique acoustic signature. We analyze how different materials interact with sound waves to optimize resonance and absorption.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 50 Q30 30, 40 50 Q50 70, 60 50 Q70 30, 80 50" stroke="#FFB300" stroke-width="3" fill="none" class="amplify-wave"/>
+                                <circle cx="50" cy="50" r="8" fill="#66BB6A" opacity="0.6"/>
+                                <circle cx="50" cy="50" r="15" fill="#66BB6A" opacity="0.3"/>
+                            </svg>
+                        </div>
+                        <h3>Natural Sound Amplification</h3>
+                        <p>Harness the power of natural acoustics. Our designs amplify desired sounds while minimizing unwanted noise, creating spaces that feel alive and harmonious.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sound Propagation Simulator -->
+    <section class="simulator-section">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Interactive Sound Propagation Simulator</h2>
+                    <p class="section-subtitle">Experience how sound travels through architectural spaces</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="simulator-container">
+                        <canvas id="simulatorCanvas"></canvas>
+                        <div class="simulator-controls">
+                            <div class="control-group">
+                                <label>Sound Source Position</label>
+                                <input type="range" id="sourceX" min="0" max="100" value="50" class="form-range">
+                            </div>
+                            <div class="control-group">
+                                <label>Frequency (Hz)</label>
+                                <input type="range" id="frequency" min="100" max="2000" value="440" class="form-range">
+                                <span id="frequencyValue">440 Hz</span>
+                            </div>
+                            <div class="control-group">
+                                <label>Material Absorption</label>
+                                <input type="range" id="absorption" min="0" max="100" value="30" class="form-range">
+                                <span id="absorptionValue">30%</span>
+                            </div>
+                            <button class="btn btn-accent" id="startSimulation">Start Simulation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">© 2025 Sonic Architecture. Developed by <a href="https://rivertheme.com/" target="_blank" rel="noopener noreferrer" class="footer-link">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

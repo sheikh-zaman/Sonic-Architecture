@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#0097A7"/>
+  
+  <!-- Sound waves emanating from building -->
+  <path d="M30 50 Q35 40, 40 50 Q45 60, 50 50" 
+        stroke="#FFB300" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.9"/>
+  <path d="M30 50 Q35 60, 40 50 Q45 40, 50 50" 
+        stroke="#FFB300" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.9"/>
+  
+  <path d="M50 50 Q55 40, 60 50 Q65 60, 70 50" 
+        stroke="#FFB300" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.7"/>
+  <path d="M50 50 Q55 60, 60 50 Q65 40, 70 50" 
+        stroke="#FFB300" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.7"/>
+  
+  <!-- Building structure -->
+  <rect x="35" y="30" width="30" height="40" 
+        fill="#FAFAFA" 
+        opacity="0.9" 
+        stroke="#FFB300" 
+        stroke-width="1.5"/>
+  
+  <!-- Building windows -->
+  <rect x="40" y="40" width="6" height="8" 
+        fill="#0097A7" 
+        opacity="0.6"/>
+  <rect x="50" y="40" width="6" height="8" 
+        fill="#0097A7" 
+        opacity="0.6"/>
+  <rect x="40" y="52" width="6" height="8" 
+        fill="#0097A7" 
+        opacity="0.6"/>
+  <rect x="50" y="52" width="6" height="8" 
+        fill="#0097A7" 
+        opacity="0.6"/>
+  
+  <!-- Sound source point -->
+  <circle cx="50" cy="50" r="3" fill="#66BB6A"/>
+  <circle cx="50" cy="50" r="6" fill="#66BB6A" opacity="0.3"/>
+</svg>
+
